@@ -1,0 +1,12 @@
+kind: RoleBinding
+apiVersion: rbac.authorization.k8s.io/v1
+metadata:
+  name: chatbot-oct15-demo-00-dsp-job-rolebinding
+subjects:
+  - kind: ServiceAccount
+    name: chatbot-oct15-demo-00-dsp-job
+    namespace: chatbot-oct15-demo-00
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: chatbot-oct15-demo-00-dsp-job-role
